@@ -883,6 +883,12 @@ section .row span {
   vertical-align: middle;
   border-radius: 2px;
 }
+#projects .project-wrapper__image .thumbnail .experience-logo {
+  aspect-ratio: 3 / 2;
+  height: auto;
+  object-fit: contain;
+  background: #fff;
+}
 @media (max-width: 37.5em) {
   #projects .project-wrapper__image .thumbnail {
     box-shadow: none;
@@ -1002,6 +1008,7 @@ section .row span {
   gap: 2rem;
   justify-items: center;
 }
+
 
 .skill-icon {
   width: 80px;
